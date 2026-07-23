@@ -1,0 +1,6 @@
+{
+  "name": "Pomodoro Timer",
+  "description": "A modern web-based Pomodoro timer with a clean countdown display, start and reset controls, modes, and audio notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
